@@ -1,0 +1,128 @@
+[INFO] [1797362567.130828045] [mission]: Flight test node started
+[INFO] [1797362567.131319032] [mission]: Waiting for ArduPilot and ROS services...
+[INFO] [1797362567.477530752] [mission]: Mission: algorithm D, safety margin 0.5 m, max speed 0.6 m/s
+[INFO] [1797362568.135396073] [mission]: Start: x=-0.02, y=-0.01
+[INFO] [1797362568.135919110] [mission]: Target P1: x=-5.22, y=0.39
+[INFO] [1797362568.136346826] [mission]: Target P2: x=-7.82, y=-1.41
+[INFO] [1797362568.136768185] [mission]: Target P3: x=-8.22, y=-0.21
+[INFO] [1797362568.137235388] [mission]: Target P4: x=-5.82, y=1.09
+[INFO] [1797362568.137657552] [mission]: Target P5: x=-4.72, y=-0.51
+[INFO] [1797362568.138273069] [mission]: ArduPilot and all services are available
+[INFO] [1797362568.329404330] [mission]: State: WAITING_FOR_SYSTEM -> PREARM_CHECK
+[INFO] [1797362568.333396844] [mission]: Running pre-arm check
+[INFO] [1797362568.345640906] [mission]: Pre-arm check passed: Vehicle is Armable
+[INFO] [1797362568.549751665] [mission]: State: PREARM_CHECK -> SETTING_GUIDED
+[INFO] [1797362568.550490561] [mission]: Requesting flight mode 4
+[INFO] [1797362568.558575400] [mission]: GUIDED mode enabled
+[INFO] [1797362568.774632591] [mission]: State: SETTING_GUIDED -> ARMING
+[INFO] [1797362568.775697886] [mission]: Requesting motor arming
+[INFO] [1797362568.797495400] [mission]: Motors armed
+[INFO] [1797362569.040485761] [mission]: State: ARMING -> TAKING_OFF
+[INFO] [1797362569.042350342] [mission]: Requesting takeoff to 2.0 m
+[INFO] [1797362569.049111855] [mission]: Takeoff command accepted
+[INFO] [1797362569.049912266] [mission]: Hovering for 30.0 seconds
+[INFO] [1797362569.258579713] [mission]: State: TAKING_OFF -> HOVERING
+[INFO] [1797362578.398815957] [mission]: Takeoff altitude reached: 1.83 m
+[INFO] [1797362578.547705475] [mission]: State: HOVERING -> PLANNING
+[INFO] [1797362578.699396888] [mission]: Path to P1: 8 points, 137 ms, 13870 cells expanded
+[INFO] [1797362578.734368856] [mission]: State: PLANNING -> FOLLOWING_PATH
+[WARN] [1797362584.217479984] [mission]: Path blocked on updated map
+[INFO] [1797362584.363033665] [mission]: State: FOLLOWING_PATH -> PLANNING
+[INFO] [1797362584.805546741] [mission]: Path to P1: 6 points, 126 ms, 13929 cells expanded (replanned)
+[INFO] [1797362584.808778119] [mission]: State: PLANNING -> FOLLOWING_PATH
+[WARN] [1797362593.240614151] [mission]: Path blocked on updated map
+[INFO] [1797362593.372670500] [mission]: State: FOLLOWING_PATH -> PLANNING
+[INFO] [1797362593.947101719] [mission]: Path to P1: 5 points, 139 ms, 16323 cells expanded (replanned)
+[INFO] [1797362593.949876045] [mission]: State: PLANNING -> FOLLOWING_PATH
+[WARN] [1797362604.247820758] [mission]: Path blocked on updated map
+[INFO] [1797362604.423721935] [mission]: State: FOLLOWING_PATH -> PLANNING
+[INFO] [1797362604.941051149] [mission]: Path to P1: 4 points, 135 ms, 15367 cells expanded (replanned)
+[INFO] [1797362604.944157718] [mission]: State: PLANNING -> FOLLOWING_PATH
+[WARN] [1797362608.249047498] [mission]: Path blocked on updated map
+[INFO] [1797362608.375983995] [mission]: State: FOLLOWING_PATH -> PLANNING
+[INFO] [1797362608.874803424] [mission]: Path to P1: 5 points, 67 ms, 9418 cells expanded (replanned)
+[INFO] [1797362608.930259782] [mission]: State: PLANNING -> FOLLOWING_PATH
+[INFO] [1797362633.137863447] [mission]: State: FOLLOWING_PATH -> POINT_REACHED
+[INFO] [1797362634.485601578] [mission]: P1 reached: target (-5.22, 0.39), actual (-5.22, 0.45), error 0.064 m
+[INFO] [1797362634.618238022] [mission]: State: POINT_REACHED -> PLANNING
+[INFO] [1797362634.833604378] [mission]: Path to P2: 6 points, 201 ms, 23454 cells expanded
+[INFO] [1797362634.836565110] [mission]: State: PLANNING -> FOLLOWING_PATH
+[WARN] [1797362645.175459432] [mission]: Path blocked on updated map
+[INFO] [1797362645.323046056] [mission]: State: FOLLOWING_PATH -> PLANNING
+[INFO] [1797362645.881198932] [mission]: Path to P2: 7 points, 140 ms, 18389 cells expanded (replanned)
+[INFO] [1797362645.884900415] [mission]: State: PLANNING -> FOLLOWING_PATH
+[WARN] [1797362647.197978004] [mission]: Path blocked on updated map
+[INFO] [1797362647.321378777] [mission]: State: FOLLOWING_PATH -> PLANNING
+[INFO] [1797362647.759546725] [mission]: Path to P2: 7 points, 144 ms, 17922 cells expanded (replanned)
+[INFO] [1797362647.764221218] [mission]: State: PLANNING -> FOLLOWING_PATH
+[WARN] [1797362649.206852738] [mission]: Path blocked on updated map
+[INFO] [1797362649.340860124] [mission]: State: FOLLOWING_PATH -> PLANNING
+[INFO] [1797362649.779133811] [mission]: Path to P2: 7 points, 142 ms, 17653 cells expanded (replanned)
+[INFO] [1797362649.783121716] [mission]: State: PLANNING -> FOLLOWING_PATH
+[WARN] [1797362658.148452857] [mission]: Path blocked on updated map
+[INFO] [1797362658.306619294] [mission]: State: FOLLOWING_PATH -> PLANNING
+[INFO] [1797362658.753885308] [mission]: Path to P2: 5 points, 129 ms, 13538 cells expanded (replanned)
+[INFO] [1797362658.768889022] [mission]: State: PLANNING -> FOLLOWING_PATH
+[WARN] [1797362676.159670498] [mission]: Path blocked on updated map
+[INFO] [1797362676.287258350] [mission]: State: FOLLOWING_PATH -> PLANNING
+[INFO] [1797362676.570494981] [mission]: Path to P2: 3 points, 18 ms, 2565 cells expanded (replanned)
+[INFO] [1797362676.682499424] [mission]: State: PLANNING -> FOLLOWING_PATH
+[WARN] [1797362681.205019444] [mission]: Path blocked on updated map
+[INFO] [1797362681.360783976] [mission]: State: FOLLOWING_PATH -> PLANNING
+[INFO] [1797362681.821803261] [mission]: Path to P2: 4 points, 12 ms, 1300 cells expanded (replanned)
+[INFO] [1797362681.961014065] [mission]: State: PLANNING -> FOLLOWING_PATH
+[INFO] [1797362694.902820909] [mission]: State: FOLLOWING_PATH -> POINT_REACHED
+[INFO] [1797362696.478729763] [mission]: P2 reached: target (-7.82, -1.41), actual (-7.84, -1.34), error 0.074 m
+[INFO] [1797362696.646357457] [mission]: State: POINT_REACHED -> PLANNING
+[INFO] [1797362696.657153715] [mission]: Path to P3: 2 points, 2 ms, 306 cells expanded
+[INFO] [1797362696.814975420] [mission]: State: PLANNING -> FOLLOWING_PATH
+[INFO] [1797362701.562966993] [mission]: State: FOLLOWING_PATH -> POINT_REACHED
+[INFO] [1797362703.407836086] [mission]: P3 reached: target (-8.22, -0.21), actual (-8.19, -0.32), error 0.110 m
+[INFO] [1797362703.728086995] [mission]: State: POINT_REACHED -> PLANNING
+[INFO] [1797362703.836105015] [mission]: Path to P4: 8 points, 83 ms, 7745 cells expanded
+[INFO] [1797362703.947363917] [mission]: State: PLANNING -> FOLLOWING_PATH
+[WARN] [1797362718.240609317] [mission]: Path blocked on updated map
+[INFO] [1797362718.361067218] [mission]: State: FOLLOWING_PATH -> PLANNING
+[INFO] [1797362718.829679953] [mission]: Path to P4: 6 points, 46 ms, 5524 cells expanded (replanned)
+[INFO] [1797362718.908705325] [mission]: State: PLANNING -> FOLLOWING_PATH
+[WARN] [1797362725.214352645] [mission]: Path blocked on updated map
+[INFO] [1797362725.337307530] [mission]: State: FOLLOWING_PATH -> PLANNING
+[INFO] [1797362725.862062968] [mission]: Path to P4: 5 points, 57 ms, 4951 cells expanded (replanned)
+[INFO] [1797362725.900924245] [mission]: State: PLANNING -> FOLLOWING_PATH
+[WARN] [1797362733.188519764] [mission]: Path blocked on updated map
+[INFO] [1797362733.320007271] [mission]: State: FOLLOWING_PATH -> PLANNING
+[INFO] [1797362733.758441557] [mission]: Path to P4: 3 points, 31 ms, 4394 cells expanded (replanned)
+[INFO] [1797362733.848051951] [mission]: State: PLANNING -> FOLLOWING_PATH
+[INFO] [1797362750.762918094] [mission]: State: FOLLOWING_PATH -> POINT_REACHED
+[INFO] [1797362752.155003238] [mission]: P4 reached: target (-5.82, 1.09), actual (-5.81, 1.17), error 0.084 m
+[INFO] [1797362752.298954820] [mission]: State: POINT_REACHED -> PLANNING
+[INFO] [1797362752.313621174] [mission]: Path to P5: 2 points, 6 ms, 660 cells expanded
+[INFO] [1797362752.435858205] [mission]: State: PLANNING -> FOLLOWING_PATH
+[INFO] [1797362758.237598197] [mission]: State: FOLLOWING_PATH -> POINT_REACHED
+[INFO] [1797362759.560958444] [mission]: P5 reached: target (-4.72, -0.51), actual (-4.77, -0.43), error 0.094 m
+[INFO] [1797362759.562211592] [mission]: All points reached, landing
+[INFO] [1797362759.676793751] [mission]: State: POINT_REACHED -> LANDING
+[INFO] [1797362759.677575206] [mission]: Requesting flight mode 9
+[INFO] [1797362759.684748089] [mission]: LAND mode enabled
+[INFO] [1797362759.814290609] [mission]: State: LANDING -> WAITING_FOR_LANDING
+[INFO] [1797362768.823182569] [mission]: Landing completed
+[INFO] [1797362768.823687911] [mission]: Final Gazebo altitude: 0.19 m
+[INFO] [1797362768.824010915] [mission]: Flight test completed successfully
+[INFO] [1797362768.826557983] [mission]: Map saved: logs/map_T3_T4.npz
+[INFO] [1797362768.828771267] [mission]: --- Mission result ---
+[INFO] [1797362768.829381245] [mission]: run: T3_T4
+[INFO] [1797362768.829929756] [mission]: safety_margin_m: 0.5
+[INFO] [1797362768.830743887] [mission]: planned_length_m: 49.15
+[INFO] [1797362768.831783554] [mission]: flown_distance_m: 55.96
+[INFO] [1797362768.832339201] [mission]: plan_time_ms: 1614.5
+[INFO] [1797362768.832704612] [mission]: expanded_cells: 187308
+[INFO] [1797362768.833047176] [mission]: replans: 13
+[INFO] [1797362768.833514672] [mission]: straight_moves: 343
+[INFO] [1797362768.834014244] [mission]: diagonal_moves: 118
+[INFO] [1797362768.834329746] [mission]: turns: 16
+[INFO] [1797362768.834648783] [mission]: mission_time_s: 140.2
+[INFO] [1797362768.834997627] [mission]: min_distance_m: 0.49
+[INFO] [1797362768.835292693] [mission]: mean_point_error_m: 0.085
+[INFO] [1797362768.835640680] [mission]: max_point_error_m: 0.11
+[INFO] [1797362768.836044346] [mission]: success: yes
+[INFO] [1797362768.836647973] [mission]: result: completed

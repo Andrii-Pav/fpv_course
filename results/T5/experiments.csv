@@ -1,0 +1,4 @@
+run,safety_margin_m,planned_length_m,flown_distance_m,plan_time_ms,expanded_cells,replans,straight_moves,diagonal_moves,turns,mission_time_s,min_distance_m,mean_point_error_m,max_point_error_m,success,result
+margin_0.4,0.4,47.34,51.86,1186.4,147465,8,334,113,12,125.8,0.33,0.09,0.113,yes,completed
+margin_0.5,0.5,48.34,53.05,1129.5,128511,6,349,109,12,125.8,0.46,0.09,0.112,yes,completed
+margin_0.6,0.6,49.25,54.25,1140.6,141596,8,353,111,13,130.1,0.6,0.087,0.114,yes,completed
